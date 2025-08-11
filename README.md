@@ -9,6 +9,6 @@ Este projeto é uma API REST desenvolvida com:
  - PostgreSQL como banco de dados relacional
 
  - Redis para cache e melhoria de performance
- - 
+   
 
 💡 Status: Em desenvolvimento — novas funcionalidades e ajustes estão sendo implementados continuamente.
