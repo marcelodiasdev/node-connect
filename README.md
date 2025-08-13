@@ -9,6 +9,8 @@ Este projeto é uma API REST desenvolvida com:
  - PostgreSQL como banco de dados relacional
 
  - Redis para cache e melhoria de performance
+
+ - Drizzle ORM — mapeamento objeto-relacional moderno e tipado, facilitando consultas e migrações de banco de dados
    
 
 💡 Status: Em desenvolvimento — novas funcionalidades e ajustes estão sendo implementados continuamente.
