@@ -11,6 +11,7 @@ import {
 
 import { env } from "./env";
 import { subscribeToEventRoute } from "./routes/subscribe-to-event-route";
+import { accessInviteLinkRoute } from "./routes/access-invite-link-route";
 
 const app = fastify().withTypeProvider<ZodTypeProvider>();
 
@@ -31,6 +32,7 @@ app.register(fastifySwagger, {
 app.register(fastifySwaggerUi, { routePrefix: "/docs" });
 
 app.register(subscribeToEventRoute);
+app.register(accessInviteLinkRoute);
 
 app.listen({ port: env.PORT }).then(() => {
   console.log("rodooou 2");
